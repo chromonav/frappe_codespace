@@ -16,6 +16,7 @@
     "ms-vscode.live-server",
     "grapecity.gc-excelviewer",
     "mtxr.sqltools",
-    "visualstudioexptteam.vscodeintellicode"
+    "visualstudioexptteam.vscodeintellicode",
+    "anthropic.claude-code"
   ]
 }
