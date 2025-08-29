@@ -42,3 +42,5 @@ bench new-site dev.localhost \
 bench --site dev.localhost set-config developer_mode 1
 bench --site dev.localhost clear-cache
 bench use dev.localhost
+
+npm install -g @anthropic-ai/claude-code
