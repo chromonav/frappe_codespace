@@ -1,22 +1,75 @@
 {
   "name": "Frappe Bench",
-  "forwardPorts": [8000, 9000, 6787],
+  "forwardPorts": [
+    8000,
+    9000,
+    6787
+  ],
+  "runArgs": [
+    "--privileged"
+  ],
   "remoteUser": "frappe",
   "settings": {
     "terminal.integrated.defaultProfile.linux": "bash",
     "debug.node.autoAttach": "disabled"
   },
+  "runArgs": [
+    "--privileged"
+  ],
   "dockerComposeFile": "./docker-compose.yml",
   "service": "frappe",
+  "onCreateCommand": "npm install -g claude-flow@alpha && npm install -g @anthropic-ai/claude-code",
   "workspaceFolder": "/workspace/frappe-bench",
   "postCreateCommand": "bash /workspace/scripts/init.sh",
+  "remoteEnv": {
+    "CLAUDE_FLOW_TOOL_DIR": "${containerWorkspaceFolder}/claude-flow-tool",
+    "CLAUDE_FLOW_PROJECT_DIR": "${containerWorkspaceFolder}/project",
+    "CLAUDE_FLOW_MEMORY_DIR": "${containerWorkspaceFolder}/claude-flow-tool/memory"
+  },
   "shutdownAction": "stopCompose",
-  "extensions": [
-    "ms-python.python",
-    "ms-vscode.live-server",
-    "grapecity.gc-excelviewer",
-    "mtxr.sqltools",
-    "visualstudioexptteam.vscodeintellicode",
-    "anthropic.claude-code"
-  ]
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-vscode.live-server",
+        "grapecity.gc-excelviewer",
+        "mtxr.sqltools",
+        "anthropic.claude-code",
+        "visualstudioexptteam.vscodeintellicode",
+        "rooveterinaryinc.roo-cline",
+        "vsls-contrib.gistfs",
+        "ms-python.python",
+        "ms-python.debugpy",
+        "ms-python.vscode-pylance",
+        "github.copilot",
+        "github.copilot-chat"
+      ],
+      "settings": {
+        "terminal.integrated.cwd": "${workspaceFolder}/project",
+        "files.exclude": {
+          "**/node_modules": true,
+          "**/.git": false,
+          "**/claude-flow-tool/memory/sessions/*": true,
+          "**/claude-flow-tool/memory/agents/*": true,
+          "**/claude-flow-tool/coordination/memory_bank/*": true,
+          "**/claude-flow-tool/coordination/subtasks/*": true,
+          "**/claude-flow-tool/coordination/orchestration/*": true
+        },
+        "search.exclude": {
+          "**/node_modules": true,
+          "**/claude-flow-tool/memory/**": true,
+          "**/claude-flow-tool/coordination/**": true
+        },
+        "editor.formatOnSave": true,
+        "editor.codeActionsOnSave": {
+          "source.fixAll": "explicit"
+        }
+      }
+    }
+  },
+  "mounts": [
+    "source=${localWorkspaceFolderBasename}-claude-flow-memory,target=/workspaces/${localWorkspaceFolderBasename}/claude-flow-tool/memory,type=volume"
+  ],
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/${localWorkspaceFolderBasename},type=bind",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}"
 }
