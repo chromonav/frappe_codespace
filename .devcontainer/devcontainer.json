@@ -18,7 +18,7 @@
   ],
   "dockerComposeFile": "./docker-compose.yml",
   "service": "frappe",
-  "onCreateCommand": "npm install -g claude-flow@alpha && npm install -g @anthropic-ai/claude-code",
+  "onCreateCommand": "nvm use 18 && npm install -g claude-flow@alpha && npm install -g @anthropic-ai/claude-code",
   "workspaceFolder": "/workspace/frappe-bench",
   "postCreateCommand": "bash /workspace/scripts/init.sh",
   "remoteEnv": {
