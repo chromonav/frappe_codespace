@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bench start:*)",
+      "Read(/workspaces/frappe_codespace/.devcontainer/**)",
+      "Read(/workspaces/frappe_codespace/**)",
+      "Read(/workspaces/frappe_codespace/**)",
+      "Bash(mysql:*)",
+      "Bash(curl:*)",
+      "Bash(bench build:*)",
+      "Bash(bench:*)",
+      "Bash(redis-cli:*)",
+      "Read(/workspaces/frappe_codespace/.devcontainer/**)",
+      "Bash(netstat:*)",
+      "Bash(pkill:*)",
+      "Read(/workspaces/frappe_codespace/scripts/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

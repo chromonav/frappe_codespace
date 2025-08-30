@@ -1,0 +1,237 @@
+2025-08-29 18:34:35,682 DEBUG cd frappe-bench && python3 -m venv env
+2025-08-29 18:34:39,926 DEBUG cd frappe-bench && /workspace/frappe-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-08-29 18:34:42,491 DEBUG cd frappe-bench && /workspace/frappe-bench/env/bin/python -m pip install --quiet wheel
+2025-08-29 18:34:43,513 LOG Getting frappe
+2025-08-29 18:34:43,513 DEBUG cd frappe-bench/apps && git clone https://github.com/frappe/frappe.git  --depth 1 --origin upstream
+2025-08-29 18:34:48,282 LOG Installing frappe
+2025-08-29 18:34:48,287 DEBUG cd /workspace/frappe-bench && /workspace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspace/frappe-bench/apps/frappe 
+2025-08-29 18:36:03,592 DEBUG cd /workspace/frappe-bench/apps/frappe && yarn install --check-files
+2025-08-29 18:36:04,666 ERROR There was a problem while creating frappe-bench
+2025-08-29 21:21:59,190 INFO /home/frappe/.local/bin/bench version
+2025-08-29 21:22:30,475 INFO /home/frappe/.local/bin/bench version
+2025-08-29 21:23:11,473 INFO /home/frappe/.local/bin/bench --help
+2025-08-29 21:23:13,414 INFO /home/frappe/.local/bin/bench new-site --help
+2025-08-29 21:27:00,294 INFO /home/frappe/.local/bin/bench new-site frappe-dev.local --db-name frappe_dev_db --mariadb-root-password  --admin-password admin123 --set-default
+2025-08-29 21:27:10,443 INFO /home/frappe/.local/bin/bench new-site frappe-dev.local --db-name frappe_dev_db --mariadb-root-username frappe --mariadb-root-password frappe123 --admin-password admin123 --set-default
+2025-08-29 21:27:16,821 INFO /home/frappe/.local/bin/bench drop-site frappe-dev.local --force
+2025-08-29 21:27:29,108 INFO /home/frappe/.local/bin/bench new-site frappe-dev.local --db-name frappe_dev_db --admin-password admin123 --mariadb-root-username root --set-default
+2025-08-29 21:27:49,172 INFO /home/frappe/.local/bin/bench new-site frappe-dev.local --db-name frappe_dev_db --mariadb-root-password  --admin-password admin123 --set-default
+2025-08-29 21:27:57,058 INFO /home/frappe/.local/bin/bench new-site frappe-dev.local --db-name frappe_dev_db --mariadb-root-password  --admin-password admin123 --set-default --force
+2025-08-29 21:28:04,942 INFO /home/frappe/.local/bin/bench new-site frappe-dev.local --db-name frappe_dev_db --admin-password admin123 --set-default --force
+2025-08-29 21:28:39,374 INFO /home/frappe/.local/bin/bench --site frappe-dev.local console
+2025-08-29 21:28:57,712 INFO /home/frappe/.local/bin/bench new-site frappe-dev.local --db-name frappe_dev_db --admin-password admin123 --mariadb-root-username root --set-default
+2025-08-29 21:29:13,338 INFO /home/frappe/.local/bin/bench new-site frappe-dev.local --db-name frappe_dev_db --admin-password admin123 --mariadb-root-username root --set-default
+2025-08-29 21:29:25,407 INFO /home/frappe/.local/bin/bench new-site frappe-dev.local --db-name frappe_dev_db --admin-password admin123 --mariadb-root-username root --set-default --force
+2025-08-29 21:30:09,503 INFO /home/frappe/.local/bin/bench --site frappe-dev.local list-apps
+2025-08-29 21:30:15,792 INFO /home/frappe/.local/bin/bench --site frappe-dev.local show-config
+2025-08-29 21:30:34,158 INFO /home/frappe/.local/bin/bench --site frappe-dev.local console
+2025-08-29 21:30:41,472 INFO /home/frappe/.local/bin/bench start
+2025-08-29 21:31:12,867 INFO /home/frappe/.local/bin/bench start
+2025-08-29 21:31:29,320 INFO /home/frappe/.local/bin/bench start
+2025-08-29 21:34:28,730 INFO /home/frappe/.local/bin/bench start
+2025-08-29 21:34:29,380 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-08-29 21:34:29,396 INFO /home/frappe/.local/bin/bench watch
+2025-08-29 21:34:29,596 INFO /home/frappe/.local/bin/bench worker
+2025-08-29 21:34:29,605 INFO /home/frappe/.local/bin/bench schedule
+2025-08-29 21:35:13,783 INFO /home/frappe/.local/bin/bench start
+2025-08-29 21:35:14,985 INFO /home/frappe/.local/bin/bench watch
+2025-08-29 21:35:15,095 INFO /home/frappe/.local/bin/bench worker
+2025-08-29 21:35:15,262 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-08-29 21:35:15,341 INFO /home/frappe/.local/bin/bench schedule
+2025-08-29 21:43:28,781 INFO /home/frappe/.local/bin/bench start
+2025-08-29 21:43:29,719 INFO /home/frappe/.local/bin/bench worker
+2025-08-29 21:43:29,729 INFO /home/frappe/.local/bin/bench watch
+2025-08-29 21:43:29,748 INFO /home/frappe/.local/bin/bench schedule
+2025-08-29 21:43:29,772 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-08-29 21:45:57,388 INFO /home/frappe/.local/bin/bench start
+2025-08-29 21:45:58,469 INFO /home/frappe/.local/bin/bench watch
+2025-08-29 21:45:58,548 INFO /home/frappe/.local/bin/bench schedule
+2025-08-29 21:45:58,583 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-08-29 21:45:58,588 INFO /home/frappe/.local/bin/bench worker
+2025-08-29 21:46:40,269 INFO /home/frappe/.local/bin/bench build --app frappe
+2025-08-29 21:47:28,861 INFO /home/frappe/.local/bin/bench start
+2025-08-29 21:47:29,476 INFO /home/frappe/.local/bin/bench worker
+2025-08-29 21:47:29,783 INFO /home/frappe/.local/bin/bench schedule
+2025-08-29 21:47:29,789 INFO /home/frappe/.local/bin/bench watch
+2025-08-29 21:47:29,811 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-08-29 21:48:24,927 INFO /home/frappe/.local/bin/bench buid
+2025-08-29 21:48:27,171 INFO /home/frappe/.local/bin/bench build
+2025-08-29 21:48:53,994 INFO /home/frappe/.local/bin/bench start
+2025-08-29 21:48:54,634 INFO /home/frappe/.local/bin/bench schedule
+2025-08-29 21:48:54,659 INFO /home/frappe/.local/bin/bench watch
+2025-08-29 21:48:54,667 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-08-29 21:48:54,758 INFO /home/frappe/.local/bin/bench worker
+2025-08-29 21:49:02,560 INFO /home/frappe/.local/bin/bench build
+2025-08-29 21:49:54,560 INFO /home/frappe/.local/bin/bench --site all set-admin-password 123
+2025-08-29 21:57:38,081 INFO /home/frappe/.local/bin/bench start
+2025-08-29 21:57:38,902 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-08-29 21:57:39,000 INFO /home/frappe/.local/bin/bench worker
+2025-08-29 21:57:39,037 INFO /home/frappe/.local/bin/bench watch
+2025-08-29 21:57:39,086 INFO /home/frappe/.local/bin/bench schedule
+2025-08-29 22:00:26,034 INFO /home/frappe/.local/bin/bench start
+2025-08-29 22:00:26,591 INFO /home/frappe/.local/bin/bench worker
+2025-08-29 22:00:26,907 INFO /home/frappe/.local/bin/bench watch
+2025-08-29 22:00:26,920 INFO /home/frappe/.local/bin/bench schedule
+2025-08-29 22:00:27,105 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-08-29 22:05:13,928 INFO /home/frappe/.local/bin/bench start
+2025-08-29 22:05:14,465 INFO /home/frappe/.local/bin/bench schedule
+2025-08-29 22:05:15,057 INFO /home/frappe/.local/bin/bench watch
+2025-08-29 22:05:15,105 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-08-29 22:05:15,124 INFO /home/frappe/.local/bin/bench worker
+2025-08-29 22:07:44,711 INFO /home/frappe/.local/bin/bench --site all list-apps
+2025-08-29 22:08:47,221 INFO /home/frappe/.local/bin/bench --site frappe-dev.local migrate
+2025-08-29 22:08:53,608 INFO /home/frappe/.local/bin/bench reinstall --yes
+2025-08-29 22:08:59,974 INFO /home/frappe/.local/bin/bench reinstall --yes --db-root-password 123 --admin-password admin
+2025-08-29 22:09:40,694 INFO /home/frappe/.local/bin/bench start
+2025-08-29 22:09:41,463 INFO /home/frappe/.local/bin/bench schedule
+2025-08-29 22:09:41,500 INFO /home/frappe/.local/bin/bench worker
+2025-08-29 22:09:41,699 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-08-29 22:09:41,828 INFO /home/frappe/.local/bin/bench watch
+2025-08-29 22:11:07,865 INFO /home/frappe/.local/bin/bench buid
+2025-08-29 22:11:10,642 INFO /home/frappe/.local/bin/bench build
+2025-08-29 22:19:09,469 INFO /home/frappe/.local/bin/bench start
+2025-08-29 22:19:10,438 INFO /home/frappe/.local/bin/bench serve --port 8000
+2025-08-29 22:19:10,481 INFO /home/frappe/.local/bin/bench worker
+2025-08-29 22:19:10,482 INFO /home/frappe/.local/bin/bench schedule
+2025-08-29 22:19:10,506 INFO /home/frappe/.local/bin/bench watch
+2025-08-29 22:28:46,095 INFO /home/frappe/.local/bin/bench version
+2025-08-29 22:28:47,786 INFO /home/frappe/.local/bin/bench list-apps
+2025-08-29 22:29:52,145 INFO /home/frappe/.local/bin/bench list-apps
+2025-08-29 22:29:55,155 INFO /home/frappe/.local/bin/bench list-apps
+2025-08-29 22:29:57,116 INFO /home/frappe/.local/bin/bench list-apps
+2025-08-29 22:29:57,642 INFO /home/frappe/.local/bin/bench get-app --branch version-15 https://github.com/frappe/erpnext.git
+2025-08-29 22:29:57,658 LOG Getting erpnext
+2025-08-29 22:29:57,658 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git --branch version-15 --depth 1 --origin upstream
+2025-08-29 22:30:00,658 INFO /home/frappe/.local/bin/bench get-app --branch develop https://github.com/frappe/builder.git
+2025-08-29 22:30:00,686 LOG Getting builder
+2025-08-29 22:30:00,686 DEBUG cd ./apps && git clone https://github.com/frappe/builder.git --branch develop --depth 1 --origin upstream
+2025-08-29 22:30:02,180 LOG Installing builder
+2025-08-29 22:30:02,180 DEBUG cd /workspaces/frappe_codespace/frappe-bench && /workspaces/frappe_codespace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspaces/frappe_codespace/frappe-bench/apps/builder 
+2025-08-29 22:30:06,680 LOG Installing erpnext
+2025-08-29 22:30:06,681 DEBUG cd /workspaces/frappe_codespace/frappe-bench && /workspaces/frappe_codespace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspaces/frappe_codespace/frappe-bench/apps/erpnext 
+2025-08-29 22:30:06,998 INFO /home/frappe/.local/bin/bench list-apps
+2025-08-29 22:30:08,406 INFO /home/frappe/.local/bin/bench get-app --branch main https://github.com/frappe/crm.git
+2025-08-29 22:30:08,436 LOG Getting crm
+2025-08-29 22:30:08,436 DEBUG cd ./apps && git clone https://github.com/frappe/crm.git --branch main --depth 1 --origin upstream
+2025-08-29 22:30:11,499 LOG Installing crm
+2025-08-29 22:30:11,499 DEBUG cd /workspaces/frappe_codespace/frappe-bench && /workspaces/frappe_codespace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspaces/frappe_codespace/frappe-bench/apps/crm 
+2025-08-29 22:30:21,765 INFO /home/frappe/.local/bin/bench get-app --branch develop https://github.com/frappe/lms.git
+2025-08-29 22:30:21,825 LOG Getting lms
+2025-08-29 22:30:21,825 DEBUG cd ./apps && git clone https://github.com/frappe/lms.git --branch develop --depth 1 --origin upstream
+2025-08-29 22:30:30,261 LOG Installing lms
+2025-08-29 22:30:30,262 DEBUG cd /workspaces/frappe_codespace/frappe-bench && /workspaces/frappe_codespace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspaces/frappe_codespace/frappe-bench/apps/lms 
+2025-08-29 22:30:57,595 DEBUG cd /workspaces/frappe_codespace/frappe-bench/apps/crm && yarn install --check-files
+2025-08-29 22:31:37,159 DEBUG cd /workspaces/frappe_codespace/frappe-bench/apps/builder && yarn install --check-files
+2025-08-29 22:31:42,434 DEBUG cd /workspaces/frappe_codespace/frappe-bench/apps/lms && yarn install --check-files
+2025-08-29 22:31:54,603 DEBUG cd /workspaces/frappe_codespace/frappe-bench/apps/erpnext && yarn install --check-files
+2025-08-29 22:31:57,158 DEBUG bench build --app erpnext
+2025-08-29 22:32:02,876 INFO /home/frappe/.local/bin/bench build --app erpnext
+2025-08-29 22:32:18,251 WARNING cd /workspaces/frappe_codespace/frappe-bench/apps/lms && yarn install --check-files executed with exit code 1
+2025-08-29 22:32:18,254 WARNING /home/frappe/.local/bin/bench get-app --branch develop https://github.com/frappe/lms.git executed with exit code 1
+2025-08-29 22:32:18,636 INFO /home/frappe/.local/bin/bench install-app builder
+2025-08-29 22:32:22,261 INFO /home/frappe/.local/bin/bench install-app crm
+2025-08-29 22:32:25,753 INFO /home/frappe/.local/bin/bench install-app lms
+2025-08-29 22:32:32,080 INFO /home/frappe/.local/bin/bench build
+2025-08-29 22:32:39,678 INFO /home/frappe/.local/bin/bench install-app crm
+2025-08-29 22:32:54,848 INFO /home/frappe/.local/bin/bench install-app builder
+2025-08-29 22:33:04,295 INFO /home/frappe/.local/bin/bench install-app erpnext
+2025-08-29 22:33:09,394 INFO /home/frappe/.local/bin/bench get-app --branch develop https://github.com/frappe/helpdesk.git
+2025-08-29 22:33:09,463 LOG Getting helpdesk
+2025-08-29 22:33:09,464 DEBUG cd ./apps && git clone https://github.com/frappe/helpdesk.git --branch develop --depth 1 --origin upstream
+2025-08-29 22:33:10,406 INFO /home/frappe/.local/bin/bench restart
+2025-08-29 22:33:11,646 LOG Installing helpdesk
+2025-08-29 22:33:11,653 DEBUG cd /workspaces/frappe_codespace/frappe-bench && /workspaces/frappe_codespace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspaces/frappe_codespace/frappe-bench/apps/helpdesk 
+2025-08-29 22:33:14,087 INFO /home/frappe/.local/bin/bench version
+2025-08-29 22:33:15,102 INFO /home/frappe/.local/bin/bench get-app --branch develop https://github.com/the-commit-company/raven
+2025-08-29 22:33:15,138 LOG Getting raven
+2025-08-29 22:33:15,138 DEBUG cd ./apps && git clone https://github.com/the-commit-company/raven --branch develop --depth 1 --origin upstream
+2025-08-29 22:33:16,641 INFO /home/frappe/.local/bin/bench install-app builder
+2025-08-29 22:33:17,857 LOG Installing raven
+2025-08-29 22:33:17,867 DEBUG cd /workspaces/frappe_codespace/frappe-bench && /workspaces/frappe_codespace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspaces/frappe_codespace/frappe-bench/apps/raven 
+2025-08-29 22:33:29,506 INFO /home/frappe/.local/bin/bench get-app --branch develop https://github.com/frappe/studio
+2025-08-29 22:33:29,558 LOG Getting studio
+2025-08-29 22:33:29,558 DEBUG cd ./apps && git clone https://github.com/frappe/studio --branch develop --depth 1 --origin upstream
+2025-08-29 22:33:30,763 LOG Installing studio
+2025-08-29 22:33:30,769 DEBUG cd /workspaces/frappe_codespace/frappe-bench && /workspaces/frappe_codespace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspaces/frappe_codespace/frappe-bench/apps/studio 
+2025-08-29 22:33:37,351 DEBUG cd /workspaces/frappe_codespace/frappe-bench/apps/helpdesk && yarn install --check-files
+2025-08-29 22:33:42,611 DEBUG cd /workspaces/frappe_codespace/frappe-bench/apps/studio && yarn install --check-files
+2025-08-29 22:34:08,042 INFO /home/frappe/.local/bin/bench get-app --branch develop https://github.com/frappe/erpnext.git
+2025-08-29 22:34:08,241 LOG Getting erpnext
+2025-08-29 22:34:08,243 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git --branch develop --depth 1 --origin upstream
+2025-08-29 22:34:22,687 LOG Installing erpnext
+2025-08-29 22:34:22,691 DEBUG cd /workspaces/frappe_codespace/frappe-bench && /workspaces/frappe_codespace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspaces/frappe_codespace/frappe-bench/apps/erpnext 
+2025-08-29 22:34:52,102 WARNING cd /workspaces/frappe_codespace/frappe-bench/apps/helpdesk && yarn install --check-files executed with exit code 1
+2025-08-29 22:34:52,113 WARNING /home/frappe/.local/bin/bench get-app --branch develop https://github.com/frappe/helpdesk.git executed with exit code 1
+2025-08-29 22:34:58,856 DEBUG cd /workspaces/frappe_codespace/frappe-bench/apps/erpnext && yarn install --check-files
+2025-08-29 22:34:59,925 DEBUG bench build --app erpnext
+2025-08-29 22:35:00,699 INFO /home/frappe/.local/bin/bench build --app erpnext
+2025-08-29 22:35:03,871 INFO /home/frappe/.local/bin/bench install-app helpdesk
+2025-08-29 22:35:07,221 WARNING bench build --app erpnext executed with exit code 1
+2025-08-29 22:35:07,221 WARNING /home/frappe/.local/bin/bench get-app --branch develop https://github.com/frappe/erpnext.git executed with exit code 1
+2025-08-29 22:35:14,715 INFO /home/frappe/.local/bin/bench list-apps
+2025-08-29 22:35:34,573 DEBUG cd /workspaces/frappe_codespace/frappe-bench/apps/raven && yarn install --check-files
+2025-08-29 22:35:36,751 INFO /home/frappe/.local/bin/bench install-app erpnext
+2025-08-29 22:35:37,326 INFO /home/frappe/.local/bin/bench install-app studio
+2025-08-29 22:35:59,419 INFO /home/frappe/.local/bin/bench install-app helpdesk
+2025-08-29 22:35:59,977 INFO /home/frappe/.local/bin/bench install-app studio
+2025-08-29 22:36:26,263 INFO /home/frappe/.local/bin/bench --site frappe-dev.local install-app studio
+2025-08-29 22:36:31,611 INFO /home/frappe/.local/bin/bench get-app --branch main https://github.com/chromonav/CN-Customer-Succcess
+2025-08-29 22:36:31,676 LOG Getting CN-Customer-Succcess
+2025-08-29 22:36:31,677 DEBUG cd ./apps && git clone https://github.com/chromonav/CN-Customer-Succcess --branch main --depth 1 --origin upstream
+2025-08-29 22:36:32,377 WARNING cd ./apps && git clone https://github.com/chromonav/CN-Customer-Succcess --branch main --depth 1 --origin upstream executed with exit code 128
+2025-08-29 22:36:32,380 WARNING /home/frappe/.local/bin/bench get-app --branch main https://github.com/chromonav/CN-Customer-Succcess executed with exit code 1
+2025-08-29 22:36:47,837 INFO /home/frappe/.local/bin/bench get-app --branch develop https://github.com/frappe/insights.git
+2025-08-29 22:36:47,860 LOG Getting insights
+2025-08-29 22:36:47,861 DEBUG cd ./apps && git clone https://github.com/frappe/insights.git --branch develop --depth 1 --origin upstream
+2025-08-29 22:36:51,978 LOG Installing insights
+2025-08-29 22:36:51,979 DEBUG cd /workspaces/frappe_codespace/frappe-bench && /workspaces/frappe_codespace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspaces/frappe_codespace/frappe-bench/apps/insights 
+2025-08-29 22:37:24,503 INFO /home/frappe/.local/bin/bench list-apps
+2025-08-29 22:38:05,776 DEBUG cd /workspaces/frappe_codespace/frappe-bench/apps/insights && yarn install --check-files
+2025-08-29 22:38:18,440 INFO /home/frappe/.local/bin/bench install-app raven
+2025-08-29 22:38:58,423 INFO /home/frappe/.local/bin/bench get-app --branch main https://github.com/chromonav/cn-social-media
+2025-08-29 22:38:58,439 LOG Getting cn-social-media
+2025-08-29 22:38:58,439 DEBUG cd ./apps && git clone https://github.com/chromonav/cn-social-media --branch main --depth 1 --origin upstream
+2025-08-29 22:38:59,233 LOG Installing cn_social_media
+2025-08-29 22:38:59,234 DEBUG cd /workspaces/frappe_codespace/frappe-bench && /workspaces/frappe_codespace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspaces/frappe_codespace/frappe-bench/apps/cn_social_media 
+2025-08-29 22:39:00,903 INFO /home/frappe/.local/bin/bench --site frappe-dev.local install-app insights
+2025-08-29 22:39:03,769 DEBUG bench build --app cn_social_media
+2025-08-29 22:39:04,006 INFO /home/frappe/.local/bin/bench build --app cn_social_media
+2025-08-29 22:39:04,541 INFO /home/frappe/.local/bin/bench version
+2025-08-29 22:39:13,180 INFO /home/frappe/.local/bin/bench install-app insights
+2025-08-29 22:39:13,752 INFO /home/frappe/.local/bin/bench install-app cn_social_media
+2025-08-29 22:39:15,389 INFO /home/frappe/.local/bin/bench list-apps --format json
+2025-08-29 22:39:25,765 INFO /home/frappe/.local/bin/bench install-app cn_social_media
+2025-08-29 22:39:26,568 INFO /home/frappe/.local/bin/bench get-app --branch version-15 https://github.com/frappe/hrms.git
+2025-08-29 22:39:26,607 LOG Getting hrms
+2025-08-29 22:39:26,607 DEBUG cd ./apps && git clone https://github.com/frappe/hrms.git --branch version-15 --depth 1 --origin upstream
+2025-08-29 22:39:28,633 LOG Installing hrms
+2025-08-29 22:39:28,634 DEBUG cd /workspaces/frappe_codespace/frappe-bench && /workspaces/frappe_codespace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspaces/frappe_codespace/frappe-bench/apps/hrms 
+2025-08-29 22:39:34,478 DEBUG cd /workspaces/frappe_codespace/frappe-bench/apps/hrms && yarn install --check-files
+2025-08-29 22:39:42,469 INFO /home/frappe/.local/bin/bench get-app --branch develop https://github.com/frappe/drive.git
+2025-08-29 22:39:42,489 LOG Getting drive
+2025-08-29 22:39:42,489 DEBUG cd ./apps && git clone https://github.com/frappe/drive.git --branch develop --depth 1 --origin upstream
+2025-08-29 22:39:45,692 LOG Installing drive
+2025-08-29 22:39:45,693 DEBUG cd /workspaces/frappe_codespace/frappe-bench && /workspaces/frappe_codespace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspaces/frappe_codespace/frappe-bench/apps/drive 
+2025-08-29 22:39:51,497 INFO /home/frappe/.local/bin/bench get-app --branch develop https://github.com/hybrowlabs/cn_todo_manager
+2025-08-29 22:39:51,515 LOG Getting cn_todo_manager
+2025-08-29 22:39:51,515 DEBUG cd ./apps && git clone https://github.com/hybrowlabs/cn_todo_manager --branch develop --depth 1 --origin upstream
+2025-08-29 22:39:52,221 WARNING cd ./apps && git clone https://github.com/hybrowlabs/cn_todo_manager --branch develop --depth 1 --origin upstream executed with exit code 128
+2025-08-29 22:39:52,222 WARNING /home/frappe/.local/bin/bench get-app --branch develop https://github.com/hybrowlabs/cn_todo_manager executed with exit code 1
+2025-08-29 22:40:01,681 INFO /home/frappe/.local/bin/bench get-app --branch main https://github.com/kittiu/doctype_permission
+2025-08-29 22:40:01,720 LOG Getting doctype_permission
+2025-08-29 22:40:01,720 DEBUG cd ./apps && git clone https://github.com/kittiu/doctype_permission --branch main --depth 1 --origin upstream
+2025-08-29 22:40:03,277 LOG Installing doctype_permission
+2025-08-29 22:40:03,278 DEBUG cd /workspaces/frappe_codespace/frappe-bench && /workspaces/frappe_codespace/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /workspaces/frappe_codespace/frappe-bench/apps/doctype_permission 
+2025-08-29 22:40:11,529 DEBUG bench build --app doctype_permission
+2025-08-29 22:40:11,885 INFO /home/frappe/.local/bin/bench build --app doctype_permission
+2025-08-29 22:40:15,594 WARNING bench build --app doctype_permission executed with exit code 1
+2025-08-29 22:40:15,595 WARNING /home/frappe/.local/bin/bench get-app --branch main https://github.com/kittiu/doctype_permission executed with exit code 1
+2025-08-29 22:40:21,816 DEBUG cd /workspaces/frappe_codespace/frappe-bench/apps/drive && yarn install --check-files
+2025-08-29 22:41:19,795 DEBUG bench build --app drive
+2025-08-29 22:41:20,883 INFO /home/frappe/.local/bin/bench build --app drive
+2025-08-29 22:42:14,044 DEBUG bench build --app hrms
+2025-08-29 22:42:14,607 INFO /home/frappe/.local/bin/bench build --app hrms
+2025-08-29 22:42:27,956 WARNING bench build --app hrms executed with exit code 1
+2025-08-29 22:42:27,956 WARNING /home/frappe/.local/bin/bench get-app --branch version-15 https://github.com/frappe/hrms.git executed with exit code 1
+2025-08-29 22:42:43,389 WARNING bench build --app drive executed with exit code 1
+2025-08-29 22:42:43,389 WARNING /home/frappe/.local/bin/bench get-app --branch develop https://github.com/frappe/drive.git executed with exit code 1

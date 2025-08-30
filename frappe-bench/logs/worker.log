@@ -1,0 +1,38 @@
+2025-08-29 21:43:31,611 Worker rq:worker:19c87b9293534b02a24b2b56ddf2d280 started with PID 57004, version 2.4.0
+2025-08-29 21:43:31,619 Subscribing to channel rq:pubsub:19c87b9293534b02a24b2b56ddf2d280
+2025-08-29 21:43:31,663 *** Listening on workspace-frappe-bench:short, workspace-frappe-bench:default, workspace-frappe-bench:long...
+2025-08-29 21:43:31,664 Cleaning registries for queue: workspace-frappe-bench:short
+2025-08-29 21:43:31,668 Cleaning registries for queue: workspace-frappe-bench:default
+2025-08-29 21:43:31,674 Cleaning registries for queue: workspace-frappe-bench:long
+2025-08-29 21:46:00,111 Worker rq:worker:67a3808080c541c1a6328213c04e6e23 started with PID 61992, version 2.4.0
+2025-08-29 21:46:00,120 Subscribing to channel rq:pubsub:67a3808080c541c1a6328213c04e6e23
+2025-08-29 21:46:00,153 *** Listening on workspace-frappe-bench:short, workspace-frappe-bench:default, workspace-frappe-bench:long...
+2025-08-29 21:46:00,174 Cleaning registries for queue: workspace-frappe-bench:short
+2025-08-29 21:46:00,186 Cleaning registries for queue: workspace-frappe-bench:default
+2025-08-29 21:46:00,199 Cleaning registries for queue: workspace-frappe-bench:long
+2025-08-29 21:47:31,546 Worker rq:worker:7a9b2b5d28c1455cab9c36d2f0706381 started with PID 65304, version 2.4.0
+2025-08-29 21:47:31,549 Subscribing to channel rq:pubsub:7a9b2b5d28c1455cab9c36d2f0706381
+2025-08-29 21:47:31,562 *** Listening on workspace-frappe-bench:short, workspace-frappe-bench:default, workspace-frappe-bench:long...
+2025-08-29 21:47:31,568 Cleaning registries for queue: workspace-frappe-bench:short
+2025-08-29 21:47:31,587 Cleaning registries for queue: workspace-frappe-bench:default
+2025-08-29 21:47:31,608 Cleaning registries for queue: workspace-frappe-bench:long
+2025-08-29 22:05:17,199 Worker rq:worker:aceb4662098a4ac0b418d757b3dc6a55 started with PID 9641, version 2.4.0
+2025-08-29 22:05:17,238 Subscribing to channel rq:pubsub:aceb4662098a4ac0b418d757b3dc6a55
+2025-08-29 22:05:17,242 *** Listening on workspace-frappe-bench:short, workspace-frappe-bench:default, workspace-frappe-bench:long...
+2025-08-29 22:05:17,243 Cleaning registries for queue: workspace-frappe-bench:short
+2025-08-29 22:05:17,245 Cleaning registries for queue: workspace-frappe-bench:default
+2025-08-29 22:05:17,248 Cleaning registries for queue: workspace-frappe-bench:long
+2025-08-29 22:09:43,239 Worker rq:worker:90954b5601744dd2bb99e1d74a320134 started with PID 17799, version 2.4.0
+2025-08-29 22:09:43,242 Subscribing to channel rq:pubsub:90954b5601744dd2bb99e1d74a320134
+2025-08-29 22:09:43,257 *** Listening on workspace-frappe-bench:short, workspace-frappe-bench:default, workspace-frappe-bench:long...
+2025-08-29 22:09:43,265 Cleaning registries for queue: workspace-frappe-bench:short
+2025-08-29 22:09:43,282 Cleaning registries for queue: workspace-frappe-bench:default
+2025-08-29 22:09:43,300 Cleaning registries for queue: workspace-frappe-bench:long
+2025-08-29 22:19:20,039 Worker rq:worker:4344e50a89744735af21e1153d34ee58 started with PID 1608, version 2.4.0
+2025-08-29 22:19:20,151 Subscribing to channel rq:pubsub:4344e50a89744735af21e1153d34ee58
+2025-08-29 22:19:20,153 *** Listening on workspace-frappe-bench:short, workspace-frappe-bench:default, workspace-frappe-bench:long...
+2025-08-29 22:19:20,154 Cleaning registries for queue: workspace-frappe-bench:short
+2025-08-29 22:19:20,155 Cleaning registries for queue: workspace-frappe-bench:default
+2025-08-29 22:19:20,157 Cleaning registries for queue: workspace-frappe-bench:long
+2025-08-29 22:20:00,734 Worker 4344e50a89744735af21e1153d34ee58 [PID 1608]: warm shut down requested
+2025-08-29 22:20:00,763 Unsubscribing from channel rq:pubsub:4344e50a89744735af21e1153d34ee58

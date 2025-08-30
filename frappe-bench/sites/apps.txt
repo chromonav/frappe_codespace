@@ -1,0 +1,13 @@
+frappe
+helpdesk
+hrms
+studio
+doctype_permission
+lms
+drive
+crm
+builder
+erpnext
+cn_social_media
+raven
+insights

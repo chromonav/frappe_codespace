@@ -1,0 +1,7 @@
+{
+ "db_host": "mariadb",
+ "db_name": "frappe_dev_db",
+ "db_password": "JELOwwUql4d0Ox12",
+ "db_type": "mariadb",
+ "db_user": "frappe_dev_db"
+}

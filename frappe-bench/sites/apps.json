@@ -1,0 +1,67 @@
+{
+    "frappe": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 1,
+        "version": "16.0.0-dev"
+    },
+    "lms": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 2,
+        "version": "2.34.0"
+    },
+    "crm": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 3,
+        "version": "1.52.9"
+    },
+    "builder": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 4,
+        "version": "1.18.0"
+    },
+    "erpnext": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 5,
+        "version": "15.77.0"
+    },
+    "cn_social_media": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "6a3d3e530d20e35207838a90e52439dede436aaa",
+            "branch": "main"
+        },
+        "required": [],
+        "idx": 6,
+        "version": "0.0.1"
+    },
+    "hrms": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "fafe5905631a2bf89be05ddff71670d7dc0540c3",
+            "branch": "version-15"
+        },
+        "required": [],
+        "idx": 7,
+        "version": "15.49.2"
+    }
+}

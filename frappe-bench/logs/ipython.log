@@ -1,0 +1,8 @@
+2025-08-29 21:30:36,041 INFO ipython === bench console session ===
+2025-08-29 21:30:36,041 INFO ipython import frappe
+2025-08-29 21:30:36,041 INFO ipython print(f"Frappe Version: {frappe.__version__}")
+2025-08-29 21:30:36,041 INFO ipython print(f"Site: {frappe.local.site}")
+2025-08-29 21:30:36,041 INFO ipython print(f"Database: {frappe.conf.db_name}")
+2025-08-29 21:30:36,041 INFO ipython print(f"Admin User exists: {frappe.db.exists('User', 'Administrator')}")
+2025-08-29 21:30:36,042 INFO ipython frappe.destroy()
+2025-08-29 21:30:36,042 INFO ipython === session end ===
